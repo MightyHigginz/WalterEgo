@@ -1,5 +1,5 @@
 # Gesetz über die Sozialversicherung der selbständigen Künstler und Publizisten (KSVG)
-Source: https://www.gesetze-im-internet.de/ksvg/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/ksvg/ (XML export, fetched 2026-11-23)
 
 
 ## Erster Teil Sozialversicherung der selbständigen

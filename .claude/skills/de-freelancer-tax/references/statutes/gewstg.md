@@ -1,5 +1,5 @@
 # Gewerbesteuergesetz (GewStG)
-Source: https://www.gesetze-im-internet.de/gewstg/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/gewstg/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

@@ -1,5 +1,5 @@
 # Solidaritätszuschlaggesetz 1995 (SolZG 1995)
-Source: https://www.gesetze-im-internet.de/solzg_1995/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/solzg_1995/ (XML export, fetched 2026-11-23)
 
 
 ### § 1 Erhebung eines Solidaritätszuschlags

@@ -1,5 +1,5 @@
 # Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) (SGB 6)
-Source: https://www.gesetze-im-internet.de/sgb_6/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/sgb_6/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

@@ -1,5 +1,5 @@
 # Steuerberatungsgesetz (StBerG)
-Source: https://www.gesetze-im-internet.de/stberg/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/stberg/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

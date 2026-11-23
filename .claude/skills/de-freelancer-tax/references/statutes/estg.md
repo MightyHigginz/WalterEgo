@@ -1,5 +1,5 @@
 # Einkommensteuergesetz (EStG)
-Source: https://www.gesetze-im-internet.de/estg/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/estg/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

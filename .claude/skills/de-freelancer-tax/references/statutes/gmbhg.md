@@ -1,5 +1,5 @@
 # Gesetz betreffend die Gesellschaften mit beschränkter Haftung (GmbHG)
-Source: https://www.gesetze-im-internet.de/gmbhg/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/gmbhg/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

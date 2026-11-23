@@ -1,5 +1,5 @@
 # Umsatzsteuer-Durchführungsverordnung (UStDV 1980)
-Source: https://www.gesetze-im-internet.de/ustdv_1980/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/ustdv_1980/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

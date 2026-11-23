@@ -1,5 +1,5 @@
 # Einkommensteuer-Durchführungsverordnung (EStDV 1955)
-Source: https://www.gesetze-im-internet.de/estdv_1955/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/estdv_1955/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 

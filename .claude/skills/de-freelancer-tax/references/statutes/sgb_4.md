@@ -1,5 +1,5 @@
 # Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) (SGB 4)
-Source: https://www.gesetze-im-internet.de/sgb_4/ (XML export, fetched 2026-10-03)
+Source: https://www.gesetze-im-internet.de/sgb_4/ (XML export, fetched 2026-11-23)
 
 
 ### Inhaltsübersicht 
