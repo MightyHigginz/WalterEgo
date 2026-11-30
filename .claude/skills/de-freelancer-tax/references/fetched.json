@@ -52,28 +52,28 @@
   "sha256_sections": "a65f75c083a43bbd1f3a0b42a6a5dfbbdb4bb2039f1ac9bca34a5fc58ebfac71"
  },
  "ustae-aktuell.txt": {
-  "checked": "2026-10-03",
-  "sha256_pdf": "ab78ca30d2e9573755053f3b2d2a96f0987b26953176c1ade54a44f5c152aa5f"
+  "checked": "2026-11-30",
+  "sha256_pdf": "406cda32cf956d29f2ffde5079c8a7f963a763aa47615c6652148856a23e4c2e"
  },
  "bmf-2025-03-18-kleinunternehmer.txt": {
-  "checked": "2026-10-03",
+  "checked": "2026-11-30",
   "sha256_pdf": "627921c9261891e4727bc07a7c5d24df6ebff2e1793ad1aa7019445f1dc5607d"
  },
  "bmf-2025-10-15-e-rechnung.txt": {
-  "checked": "2026-10-03",
+  "checked": "2026-11-30",
   "sha256_pdf": "b47bd1b6f3f8386774a3d37976a385b3443537bc2a2891b64d2eb58cfee16d7f"
  },
  "https://www.bundesfinanzministerium.de/Web/DE/Service/Publikationen/BMF_Schreiben/bmf_schreiben.html": {
-  "checked": "2026-10-03",
+  "checked": "2026-11-30",
   "sha256_titles": "35fbdb2b8ec6ca69e7e746122d2136ba0671d04557b2011c1d97a212da79633a"
  },
  "https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerarten/Umsatzsteuer/BMF_Schreiben_Allgemeines/bmf_schreiben_allgemeines.html": {
-  "checked": "2026-10-03",
+  "checked": "2026-11-30",
   "sha256_titles": "a3b6b8b311c6e1a7d2be447712997a66b68c28935afaeb544ca1eddb9ae3ecda"
  },
- "_last_run": "2026-10-03",
+ "_last_run": "2026-11-30",
  "bmf-2025-12-29-ustva-vordruck-2026.txt": {
-  "checked": "2026-10-03",
+  "checked": "2026-11-30",
   "sha256_pdf": "82e7d63a0faec542bb184acb438eaf4ce90a2d7db067bb47f92ae13b4b17613d"
  }
 }
